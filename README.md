@@ -1,1139 +1,858 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ChessMaster | Learn Chess from Beginner to Advanced</title>
-
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/themes.css">
-
-    <link
-        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
-        rel="stylesheet">
-
-    <link
-        rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+<meta charset="UTF-8">
+<title>ChessSprint | Learn Chess Fast</title>
 </head>
 
 <body>
 
 <header>
 
-<nav class="navbar">
+<h1>♔ ChessSprint</h1>
 
-<div class="logo">
-<i class="fas fa-chess-knight"></i>
-<span>ChessMaster</span>
-</div>
+<p>Learn Chess Faster. Play Smarter. Win More.</p>
 
-<ul class="nav-links">
+<hr>
 
-<li><a href="index.html">Home</a></li>
+<nav>
 
-<li><a href="play.html">Play</a></li>
-
-<li><a href="lessons.html">Lessons</a></li>
-
-<li><a href="puzzles.html">Puzzles</a></li>
-
-<li><a href="quiz.html">Quiz</a></li>
-
-<li><a href="openings.html">Openings</a></li>
-
-<li><a href="endgames.html">Endgames</a></li>
-
-<li><a href="tactics.html">Tactics</a></li>
-
-<li><a href="dashboard.html">Dashboard</a></li>
-
-<li><a href="profile.html">Profile</a></li>
-
-</ul>
-
-<div class="nav-buttons">
-
-<button id="themeToggle">
-<i class="fas fa-moon"></i>
-</button>
-
-<button class="menu-btn">
-<i class="fas fa-bars"></i>
-</button>
-
-</div>
+<a href="index.html">Home</a> |
+<a href="about.html">About</a> |
+<a href="roadmap.html">Roadmap</a> |
+<a href="leaderboard.html">Leaderboard</a> |
+<a href="profile.html">Profile</a> |
+<a href="contact.html">Contact</a>
 
 </nav>
+
+<hr>
 
 </header>
 
 <main>
 
-<section class="hero">
-
-<div class="hero-content">
-
-<h1>Master Chess Faster</h1>
+<h2>Welcome to ChessSprint</h2>
 
 <p>
 
-Learn chess through interactive lessons, puzzles,
-practice games, quizzes, opening guides, tactics,
-endgames, and AI-powered analysis.
+ChessSprint is a free website that teaches beginners how to play chess through lessons, puzzles, quizzes, and practice.
 
 </p>
 
-<div class="hero-buttons">
+<h2>Start Learning</h2>
 
-<a href="lessons.html" class="btn primary">
-Start Learning
-</a>
+<ol>
 
-<a href="play.html" class="btn secondary">
-Play Chess
-</a>
+<li>Learn the rules.</li>
 
-</div>
+<li>Practice piece movement.</li>
 
-</div>
+<li>Solve puzzles.</li>
 
-<div class="hero-image">
+<li>Study openings.</li>
 
-<img
-src="assets/images/chess-hero.png"
-alt="Chess Illustration">
+<li>Play games.</li>
 
-</div>
+</ol>
 
-</section>
-
-<section class="features">
-
-<h2>Everything You Need to Improve</h2>
-
-<div class="feature-grid">
-
-<div class="card">
-
-<i class="fas fa-book"></i>
-
-<h3>Lessons</h3>
-
-<p>
-
-Step-by-step beginner lessons with
-interactive boards.
-
-</p>
-
-</div>
-
-<div class="card">
-
-<i class="fas fa-puzzle-piece"></i>
-
-<h3>Puzzles</h3>
-
-<p>
-
-Hundreds of tactical puzzles to sharpen
-your calculation.
-
-</p>
-
-</div>
-
-<div class="card">
-
-<i class="fas fa-chess-board"></i>
-
-<h3>Play</h3>
-
-<p>
-
-Practice with a legal chessboard powered
-by chess.js.
-
-</p>
-
-</div>
-
-<div class="card">
-
-<i class="fas fa-brain"></i>
-
-<h3>AI Coach</h3>
-
-<p>
-
-Analyze your games using Stockfish.
-
-</p>
-
-</div>
-
-<div class="card">
-
-<i class="fas fa-chart-line"></i>
-
-<h3>Dashboard</h3>
-
-<p>
-
-Track lessons completed,
-quiz scores,
-and puzzle ratings.
-
-</p>
-
-</div>
-
-<div class="card">
-
-<i class="fas fa-award"></i>
-
-<h3>Achievements</h3>
-
-<p>
-
-Unlock badges as your
-chess improves.
-
-</p>
-
-</div>
-
-</div>
-
-</section>
-
-<section class="roadmap">
-
-<h2>Your Learning Journey</h2>
-
-<div class="timeline">
-
-<div class="step">
-
-<h3>1</h3>
-
-<p>Learn the pieces</p>
-
-</div>
-
-<div class="step">
-
-<h3>2</h3>
-
-<p>Master basic tactics</p>
-
-</div>
-
-<div class="step">
-
-<h3>3</h3>
-
-<p>Study openings</p>
-
-</div>
-
-<div class="step">
-
-<h3>4</h3>
-
-<p>Practice endgames</p>
-
-</div>
-
-<div class="step">
-
-<h3>5</h3>
-
-<p>Play and analyze games</p>
-
-</div>
-
-</div>
-
-</section>
-
-<section class="cta">
-
-<h2>Become a Better Chess Player Today</h2>
-
-<p>
-
-Thousands of puzzles,
-interactive lessons,
-and AI analysis await.
-
-</p>
-
-<a href="lessons.html" class="btn primary">
-
-Start Free
-
-</a>
-
-</section>
-
-</main>
-
-<footer>
-
-<div class="footer-content">
-
-<div>
-
-<h3>ChessMaster</h3>
-
-<p>
-
-Helping beginners become stronger players.
-
-</p>
-
-</div>
-
-<div>
-
-<h4>Quick Links</h4>
+<h2>Features</h2>
 
 <ul>
 
-<li><a href="lessons.html">Lessons</a></li>
+<li>100 Lessons</li>
 
-<li><a href="puzzles.html">Puzzles</a></li>
+<li>500 Chess Puzzles</li>
 
-<li><a href="play.html">Play</a></li>
+<li>Opening Encyclopedia</li>
 
-<li><a href="dashboard.html">Dashboard</a></li>
+<li>Endgame Guide</li>
+
+<li>Daily Quiz</li>
+
+<li>Player Profile</li>
+
+<li>Leaderboard</li>
 
 </ul>
 
-</div>
+<h2>Course Levels</h2>
 
-<div>
+<table border="1">
 
-<h4>Follow</h4>
+<tr>
 
-<div class="social">
+<th>Level</th>
+<th>Lessons</th>
 
-<a href="#"><i class="fab fa-facebook"></i></a>
+</tr>
 
-<a href="#"><i class="fab fa-youtube"></i></a>
+<tr>
 
-<a href="#"><i class="fab fa-github"></i></a>
+<td>Beginner</td>
+<td>1-20</td>
 
-</div>
+</tr>
 
-</div>
+<tr>
 
-</div>
+<td>Intermediate</td>
+<td>21-50</td>
 
-<div class="copyright">
+</tr>
 
-© 2026 ChessMaster. All Rights Reserved.
+<tr>
 
-</div>
+<td>Advanced</td>
+<td>51-100</td>
+
+</tr>
+
+</table>
+
+</main>
+
+<hr>
+
+<footer>
+
+<p>© 2026 ChessSprint</p>
 
 </footer>
 
-<script src="js/theme.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+<title>About ChessSprint</title>
+</head>
 
-<script src="js/app.js"></script>
+<body>
+
+<h1>About ChessSprint</h1>
+
+<hr>
+
+<nav>
+
+<a href="index.html">Home</a> |
+<a href="roadmap.html">Roadmap</a> |
+<a href="leaderboard.html">Leaderboard</a>
+
+</nav>
+
+<hr>
+
+<h2>Our Mission</h2>
+
+<p>
+
+ChessSprint helps beginners become confident chess players through simple lessons and daily practice.
+
+</p>
+
+<h2>What You'll Learn</h2>
+
+<ul>
+
+<li>Rules of Chess</li>
+
+<li>Piece Movement</li>
+
+<li>Opening Principles</li>
+
+<li>Tactics</li>
+
+<li>Strategy</li>
+
+<li>Endgames</li>
+
+</ul>
+
+<h2>Who Is It For?</h2>
+
+<p>
+
+Perfect for complete beginners, students, teachers, and anyone who wants to improve.
+
+</p>
+
+<hr>
+
+<footer>
+
+<p>ChessSprint © 2026</p>
+
+</footer>
 
 </body>
 </html>
-/* =========================
-   ChessMaster Main Styles
-========================= */
+<!DOCTYPE html>
+<html>
 
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-}
+<head>
 
-html{
-    scroll-behavior:smooth;
-}
+<title>Learning Roadmap</title>
 
-body{
-    font-family:'Poppins',sans-serif;
-    background:var(--bg);
-    color:var(--text);
-    transition:.3s;
-    line-height:1.6;
-}
+</head>
 
-/* =========================
-   Navbar
-========================= */
+<body>
 
-.navbar{
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
+<h1>Learning Roadmap</h1>
 
-    padding:18px 8%;
+<hr>
 
-    background:var(--card);
+<nav>
 
-    box-shadow:0 2px 8px rgba(0,0,0,.1);
+<a href="index.html">Home</a>
 
-    position:sticky;
-    top:0;
-    z-index:1000;
-}
+</nav>
 
-.logo{
-    display:flex;
-    align-items:center;
-    gap:10px;
+<hr>
 
-    font-size:28px;
-    font-weight:700;
+<h2>Step 1</h2>
 
-    color:var(--primary);
-}
+<p>Learn the chessboard.</p>
 
-.nav-links{
-    display:flex;
-    gap:25px;
+<h2>Step 2</h2>
 
-    list-style:none;
-}
+<p>Learn how each piece moves.</p>
 
-.nav-links a{
+<h2>Step 3</h2>
 
-    text-decoration:none;
+<p>Understand check and checkmate.</p>
 
-    color:var(--text);
+<h2>Step 4</h2>
 
-    font-weight:500;
+<p>Study opening principles.</p>
 
-    transition:.3s;
+<h2>Step 5</h2>
 
-}
+<p>Solve tactical puzzles.</p>
 
-.nav-links a:hover{
+<h2>Step 6</h2>
 
-    color:var(--primary);
+<p>Master endgames.</p>
 
-}
+<hr>
 
-.nav-buttons{
+<h2>Goal</h2>
 
-display:flex;
+<p>
 
-gap:15px;
+Complete all 100 lessons.
 
-}
+</p>
 
-.nav-buttons button{
+</body>
+</html>
+<!DOCTYPE html>
+<html>
 
-background:none;
+<head>
 
-border:none;
+<title>Leaderboard</title>
 
-font-size:22px;
+</head>
 
-cursor:pointer;
+<body>
 
-color:var(--text);
+<h1>Top Players</h1>
 
-}
+<hr>
 
-.menu-btn{
+<nav>
 
-display:none;
+<a href="index.html">Home</a>
 
-}
+</nav>
 
-/* =========================
-Hero
-========================= */
+<hr>
 
-.hero{
+<table border="1">
 
-display:grid;
+<tr>
 
-grid-template-columns:1fr 1fr;
+<th>Rank</th>
 
-align-items:center;
+<th>Player</th>
 
-padding:80px 8%;
+<th>XP</th>
 
-gap:60px;
+</tr>
 
-}
+<tr>
 
-.hero h1{
+<td>1</td>
 
-font-size:56px;
+<td>ChessMaster</td>
 
-margin-bottom:20px;
+<td>5500</td>
 
-}
+</tr>
 
-.hero p{
+<tr>
 
-font-size:18px;
+<td>2</td>
 
-margin-bottom:30px;
+<td>KnightKing</td>
 
-}
+<td>5000</td>
 
-.hero-image img{
+</tr>
 
-width:100%;
+<tr>
 
-max-width:500px;
+<td>3</td>
 
-display:block;
+<td>QueenPower</td>
 
-margin:auto;
+<td>4800</td>
 
-}
+</tr>
 
-.hero-buttons{
+<tr>
 
-display:flex;
+<td>4</td>
 
-gap:20px;
+<td>You</td>
 
-}
+<td>0</td>
 
-/* ===================== */
+</tr>
 
-.btn{
+</table>
 
-display:inline-block;
+</body>
+</html>
+<!DOCTYPE html>
+<html>
 
-padding:14px 30px;
+<head>
 
-border-radius:10px;
+<title>My Profile</title>
 
-text-decoration:none;
+</head>
 
-font-weight:600;
+<body>
 
-transition:.3s;
+<h1>My Chess Profile</h1>
 
-}
+<hr>
 
-.primary{
+<nav>
 
-background:var(--primary);
+<a href="index.html">Home</a>
 
-color:white;
+</nav>
 
-}
+<hr>
 
-.primary:hover{
+<h2>Player Information</h2>
 
-transform:translateY(-3px);
+<p>Name : Guest</p>
 
-}
+<p>Level : Beginner</p>
 
-.secondary{
+<p>XP : 0</p>
 
-background:transparent;
+<p>Lessons Completed : 0</p>
 
-border:2px solid var(--primary);
+<p>Puzzles Solved : 0</p>
 
-color:var(--primary);
+<p>Games Played : 0</p>
 
-}
+<p>Current Streak : 0 Days</p>
 
-.secondary:hover{
+<h2>Achievements</h2>
 
-background:var(--primary);
+<ul>
 
-color:white;
+<li>First Lesson ☐</li>
 
-}
+<li>10 Puzzles ☐</li>
 
-/* ========================= */
+<li>First Checkmate ☐</li>
 
-.features{
+<li>100 XP ☐</li>
 
-padding:70px 8%;
+</ul>
 
-text-align:center;
+</body>
+</html>
+<!DOCTYPE html>
+<html>
 
-}
+<head>
 
-.feature-grid{
+<title>Contact Us</title>
 
-margin-top:40px;
+</head>
 
-display:grid;
+<body>
 
-grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+<h1>Contact ChessSprint</h1>
 
-gap:30px;
+<hr>
 
-}
+<nav>
 
-.card{
+<a href="index.html">Home</a>
 
-padding:30px;
+</nav>
 
-background:var(--card);
+<hr>
 
-border-radius:16px;
+<form>
 
-box-shadow:0 8px 20px rgba(0,0,0,.08);
+<label>Name</label>
 
-transition:.3s;
+<br>
 
-}
+<input type="text">
 
-.card:hover{
+<br><br>
 
-transform:translateY(-8px);
+<label>Email</label>
 
-}
+<br>
 
-.card i{
+<input type="email">
 
-font-size:40px;
+<br><br>
 
-color:var(--primary);
+<label>Subject</label>
 
-margin-bottom:20px;
+<br>
 
-}
+<input type="text">
 
-/* ========================= */
+<br><br>
 
-.roadmap{
+<label>Message</label>
 
-padding:70px 8%;
+<br>
 
-text-align:center;
+<textarea rows="8" cols="50"></textarea>
 
-}
+<br><br>
 
-.timeline{
+<input type="submit" value="Send Message">
 
-display:flex;
+<input type="reset">
 
-justify-content:space-between;
+</form>
 
-flex-wrap:wrap;
+<hr>
 
-gap:20px;
+<h2>Support</h2>
 
-margin-top:40px;
+<p>Email: support@chesssprint.com</p>
 
-}
+<p>Website: www.chesssprint.com</p>
 
-.step{
-
-flex:1;
-
-min-width:150px;
-
-background:var(--card);
-
-padding:20px;
-
-border-radius:12px;
-
-}
-
-/* ========================= */
-
-.cta{
-
-padding:80px 8%;
-
-text-align:center;
-
-}
-
-.cta h2{
-
-font-size:42px;
-
-margin-bottom:20px;
-
-}
-
-/* ========================= */
-
-footer{
-
-background:var(--card);
-
-padding:60px 8% 20px;
-
-margin-top:60px;
-
-}
-
-.footer-content{
-
-display:grid;
-
-grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-
-gap:30px;
-
-}
-
-.footer-content ul{
-
-list-style:none;
-
-margin-top:10px;
-
-}
-
-.footer-content a{
-
-text-decoration:none;
-
-color:var(--text);
-
-}
-
-.social{
-
-display:flex;
-
-gap:15px;
-
-margin-top:10px;
-
-}
-
-.social i{
-
-font-size:24px;
-
-}
-
-.copyright{
-
-text-align:center;
-
-margin-top:30px;
-
-opacity:.7;
-
-}
-
-/* =========================
-Responsive
-========================= */
-
-@media(max-width:900px){
-
-.hero{
-
-grid-template-columns:1fr;
-
-text-align:center;
-
-}
-
-.hero-buttons{
-
-justify-content:center;
-
-}
-
-.nav-links{
-
-display:none;
-
-position:absolute;
-
-top:80px;
-
-left:0;
-
-width:100%;
-
-background:var(--card);
-
-flex-direction:column;
-
-padding:20px;
-
-}
-
-.nav-links.active{
-
-display:flex;
-
-}
-
-.menu-btn{
-
-display:block;
-
-}
-
-}
-:root{
-
---primary:#2ecc71;
-
---bg:#f8f9fb;
-
---text:#222;
-
---card:#ffffff;
-
-}
-
-body.dark{
-
---bg:#121212;
-
---text:#eeeeee;
-
---card:#1f1f1f;
-
-}
-
-body{
-
-background:var(--bg);
-
-color:var(--text);
-
-transition:.3s;
-
-}
-const menuButton = document.querySelector(".menu-btn");
-const navLinks = document.querySelector(".nav-links");
-
-menuButton.addEventListener("click", () => {
-    navLinks.classList.toggle("active");
-});
-
-document.querySelectorAll(".nav-links a").forEach(link => {
-
-    link.addEventListener("click", () => {
-
-        navLinks.classList.remove("active");
-
-    });
-
-});
-const themeButton = document.getElementById("themeToggle");
-
-// Load saved theme
-const savedTheme = localStorage.getItem("theme");
-
-if (savedTheme === "dark") {
-    document.body.classList.add("dark");
-    themeButton.innerHTML = '<i class="fas fa-sun"></i>';
-}
-
-// Toggle theme
-themeButton.addEventListener("click", () => {
-
-    document.body.classList.toggle("dark");
-
-    if (document.body.classList.contains("dark")) {
-
-        localStorage.setItem("theme", "dark");
-
-        themeButton.innerHTML = '<i class="fas fa-sun"></i>';
-
-    } else {
-
-        localStorage.setItem("theme", "light");
-
-        themeButton.innerHTML = '<i class="fas fa-moon"></i>';
-
-    }
-
-});
+</body>
+</html>
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Play Chess | ChessMaster</title>
-
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/themes.css">
-    <link rel="stylesheet" href="css/board.css">
-
-    <link
-        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
-        rel="stylesheet">
-
-    <link
-        rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
-
-    <!-- cm-chessboard styles -->
-    <link rel="stylesheet"
-        href="https://cdn.jsdelivr.net/npm/cm-chessboard@8/assets/chessboard.css">
+<meta charset="UTF-8">
+<title>ChessSprint - Lessons</title>
 </head>
 
 <body>
 
 <header>
-    <nav class="navbar">
-        <div class="logo">
-            <i class="fas fa-chess-knight"></i>
-            <span>ChessMaster</span>
-        </div>
 
-        <ul class="nav-links">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="play.html">Play</a></li>
-            <li><a href="lessons.html">Lessons</a></li>
-            <li><a href="puzzles.html">Puzzles</a></li>
-            <li><a href="quiz.html">Quiz</a></li>
-        </ul>
+<h1>♔ ChessSprint Lessons</h1>
 
-        <div class="nav-buttons">
-            <button id="themeToggle">
-                <i class="fas fa-moon"></i>
-            </button>
+<nav>
 
-            <button class="menu-btn">
-                <i class="fas fa-bars"></i>
-            </button>
-        </div>
-    </nav>
+<a href="../index.html">Home</a> |
+<a href="../roadmap.html">Roadmap</a> |
+<a href="lesson1.html">Start Course</a>
+
+</nav>
+
+<hr>
+
 </header>
 
-<main class="play-container">
+<h2>Beginner Course</h2>
 
-    <!-- LEFT: Chess Board -->
-    <section class="board-section">
+<ol>
 
-        <div id="board"></div>
+<li><a href="lesson1.html">Lesson 1 - The Chessboard</a></li>
 
-        <div class="board-controls">
+<li><a href="lesson2.html">Lesson 2 - Chess Pieces</a></li>
 
-            <button id="undoBtn" class="btn secondary">
-                Undo
-            </button>
+<li><a href="lesson3.html">Lesson 3 - Piece Movement</a></li>
 
-            <button id="restartBtn" class="btn primary">
-                Restart
-            </button>
+<li><a href="lesson4.html">Lesson 4 - Check & Checkmate</a></li>
 
-            <button id="flipBtn" class="btn secondary">
-                Flip Board
-            </button>
+<li><a href="lesson5.html">Lesson 5 - Castling & Special Moves</a></li>
 
-        </div>
+</ol>
 
-    </section>
+<hr>
 
-    <!-- RIGHT: Game Panel -->
-    <aside class="game-panel">
+<h2>Course Progress</h2>
 
-        <h2>Game Status</h2>
+<p>Lessons Completed: 0 / 100</p>
 
-        <div id="status">Ready to play</div>
-
-        <h3>Move History</h3>
-
-        <ol id="moveList"></ol>
-
-    </aside>
-
-</main>
-
-<!-- Libraries -->
-<script src="https://cdn.jsdelivr.net/npm/chess.js@1.0.0-beta.8/dist/chess.min.js"></script>
-
-<script type="module"
-    src="https://cdn.jsdelivr.net/npm/cm-chessboard@8/src/Chessboard.js"></script>
-
-<!-- Your scripts -->
-<script src="js/theme.js"></script>
-<script src="js/app.js"></script>
-<script src="js/board.js"></script>
+<p>Current Level: Beginner</p>
 
 </body>
 </html>
-/* =========================
-   ChessMaster Play Page
-   Board Layout Styles
-========================= */
+<!DOCTYPE html>
+<html>
+<head>
+<title>Lesson 1 - The Chessboard</title>
+</head>
 
-.play-container{
-    display:grid;
-    grid-template-columns:2fr 1fr;
-    gap:30px;
+<body>
 
-    padding:30px 8%;
-    align-items:start;
-}
+<h1>Lesson 1</h1>
 
-/* =========================
-   Chess Board Section
-========================= */
+<h2>The Chessboard</h2>
 
-.board-section{
-    display:flex;
-    flex-direction:column;
-    align-items:center;
-    gap:20px;
-}
+<hr>
 
-#board{
-    width:min(600px, 90vw);
-    aspect-ratio:1/1;
+<nav>
 
-    box-shadow:0 10px 30px rgba(0,0,0,.2);
-    border-radius:12px;
-    overflow:hidden;
-}
+<a href="../index.html">Home</a> |
+<a href="index.html">Lessons</a> |
+<a href="lesson2.html">Next Lesson ➜</a>
 
-/* =========================
-   Board Controls
-========================= */
+</nav>
 
-.board-controls{
-    display:flex;
-    gap:15px;
-    flex-wrap:wrap;
-    justify-content:center;
-}
+<hr>
 
-.board-controls .btn{
-    padding:12px 20px;
-    border-radius:10px;
-    border:none;
-    cursor:pointer;
-    font-weight:600;
-    transition:.3s;
-}
+<h2>Learning Objectives</h2>
 
-/* =========================
-   Game Panel (Right Side)
-========================= */
+<ul>
 
-.game-panel{
-    background:var(--card);
-    padding:20px;
-    border-radius:14px;
-    box-shadow:0 8px 20px rgba(0,0,0,.08);
+<li>Understand the chessboard.</li>
 
-    display:flex;
-    flex-direction:column;
-    gap:15px;
+<li>Know files and ranks.</li>
 
-    min-height:500px;
-}
+<li>Learn square names.</li>
 
-.game-panel h2,
-.game-panel h3{
-    margin-bottom:5px;
-}
+</ul>
 
-#status{
-    padding:10px;
-    background:rgba(0,0,0,.05);
-    border-radius:8px;
-    font-weight:500;
-}
+<h2>Facts</h2>
 
-/* =========================
-   Move History
-========================= */
+<ul>
 
-#moveList{
-    list-style:none;
-    padding-left:0;
+<li>64 squares</li>
 
-    max-height:300px;
-    overflow-y:auto;
+<li>32 light squares</li>
 
-    display:flex;
-    flex-direction:column;
-    gap:6px;
-}
+<li>32 dark squares</li>
 
-#moveList li{
-    padding:6px 10px;
-    background:rgba(0,0,0,.05);
-    border-radius:6px;
+<li>8 files (A-H)</li>
 
-    font-size:14px;
-}
+<li>8 ranks (1-8)</li>
 
-/* =========================
-   Buttons reuse
-========================= */
+</ul>
 
-.btn{
-    display:inline-block;
-    text-decoration:none;
-    font-weight:600;
-}
+<h2>Files</h2>
 
-.primary{
-    background:var(--primary);
-    color:white;
-}
+<p>A B C D E F G H</p>
 
-.secondary{
-    border:2px solid var(--primary);
-    color:var(--primary);
-    background:transparent;
-}
+<h2>Ranks</h2>
 
-.primary:hover,
-.secondary:hover{
-    transform:translateY(-2px);
-}
+<p>1 2 3 4 5 6 7 8</p>
 
-/* =========================
-   Responsive Design
-========================= */
+<hr>
 
-@media(max-width:900px){
+<p><b>Homework:</b></p>
 
-.play-container{
-    grid-template-columns:1fr;
-}
+<ol>
 
-.game-panel{
-    order:2;
-}
+<li>Memorize A-H.</li>
 
-.board-section{
-    order:1;
-}
+<li>Memorize 1-8.</li>
 
-#board{
-    width:95vw;
-}
+<li>Practice finding E4 and D5.</li>
 
-}
+</ol>
 
-/* =========================
-   Mobile Small Devices
-========================= */
+<hr>
 
-@media(max-width:500px){
+<a href="lesson2.html">Continue ➜</a>
 
-.board-controls{
-    flex-direction:column;
-    width:100%;
-}
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+<title>Lesson 2 - Chess Pieces</title>
+</head>
 
-.board-controls .btn{
-    width:100%;
-}
+<body>
 
-}
+<h1>Lesson 2</h1>
+
+<h2>Meet the Chess Pieces</h2>
+
+<hr>
+
+<nav>
+
+<a href="lesson1.html">⬅ Previous</a> |
+<a href="lesson3.html">Next ➜</a>
+
+</nav>
+
+<hr>
+
+<table border="1">
+
+<tr>
+
+<th>Piece</th>
+
+<th>Symbol</th>
+
+<th>Value</th>
+
+</tr>
+
+<tr>
+
+<td>King</td>
+
+<td>♔</td>
+
+<td>Priceless</td>
+
+</tr>
+
+<tr>
+
+<td>Queen</td>
+
+<td>♕</td>
+
+<td>9</td>
+
+</tr>
+
+<tr>
+
+<td>Rook</td>
+
+<td>♖</td>
+
+<td>5</td>
+
+</tr>
+
+<tr>
+
+<td>Bishop</td>
+
+<td>♗</td>
+
+<td>3</td>
+
+</tr>
+
+<tr>
+
+<td>Knight</td>
+
+<td>♘</td>
+
+<td>3</td>
+
+</tr>
+
+<tr>
+
+<td>Pawn</td>
+
+<td>♙</td>
+
+<td>1</td>
+
+</tr>
+
+</table>
+
+<hr>
+
+<a href="lesson3.html">Continue ➜</a>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+<title>Lesson 3 - Piece Movement</title>
+</head>
+
+<body>
+
+<h1>Lesson 3</h1>
+
+<h2>How Every Piece Moves</h2>
+
+<hr>
+
+<ul>
+
+<li>King → One square.</li>
+
+<li>Queen → Any direction.</li>
+
+<li>Rook → Horizontal & Vertical.</li>
+
+<li>Bishop → Diagonal.</li>
+
+<li>Knight → L Shape.</li>
+
+<li>Pawn → Forward one square.</li>
+
+</ul>
+
+<hr>
+
+<h2>Tip</h2>
+
+<p>
+
+The Knight is the only piece that can jump over other pieces.
+
+</p>
+
+<hr>
+
+<a href="lesson2.html">⬅ Previous</a>
+
+|
+
+<a href="lesson4.html">Next ➜</a>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+<title>Lesson 4 - Check & Checkmate</title>
+</head>
+
+<body>
+
+<h1>Lesson 4</h1>
+
+<h2>Check and Checkmate</h2>
+
+<hr>
+
+<p>
+
+<b>Check</b> means the king is under attack.
+
+</p>
+
+<p>
+
+<b>Checkmate</b> means the king has no legal move to escape.
+
+</p>
+
+<p>
+
+<b>Stalemate</b> is a draw because the player has no legal moves but is not in check.
+
+</p>
+
+<hr>
+
+<h2>Remember</h2>
+
+<ul>
+
+<li>You must respond to check.</li>
+
+<li>The king can never move into check.</li>
+
+</ul>
+
+<hr>
+
+<a href="lesson3.html">⬅ Previous</a>
+
+|
+
+<a href="lesson5.html">Next ➜</a>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+<title>Lesson 5 - Castling & Special Moves</title>
+</head>
+
+<body>
+
+<h1>Lesson 5</h1>
+
+<h2>Special Chess Moves</h2>
+
+<hr>
+
+<h3>Castling</h3>
+
+<p>
+
+Move the king two squares toward the rook, then place the rook next to the king.
+
+</p>
+
+<h3>Pawn Promotion</h3>
+
+<p>
+
+When a pawn reaches the last rank, it may become a Queen, Rook, Bishop, or Knight.
+
+</p>
+
+<h3>En Passant</h3>
+
+<p>
+
+A special pawn capture that is only available immediately after an opponent moves a pawn two squares forward.
+
+</p>
+
+<hr>
+
+<h2>Congratulations!</h2>
+
+<p>
+
+You have completed the first five lessons.
+
+</p>
+
+<p>
+
+Next, you will learn opening principles and basic tactics.
+
+</p>
+
+<hr>
+
+<a href="lesson4.html">⬅ Previous</a>
+
+|
+
+<a href="../index.html">Return Home</a>
+
+</body>
+</html>
